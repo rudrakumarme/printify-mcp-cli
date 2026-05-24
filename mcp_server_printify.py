@@ -680,4 +680,18 @@ async def get_shipping_rates(
 
 
 if __name__ == "__main__":
-    mcp.run(debug=False)
+    import sys
+    if "--http" in sys.argv:
+        # Streamable-HTTP mode — works through tunnels, compatible with Claude.ai
+        try:
+            idx = sys.argv.index("--http")
+            port = int(sys.argv[idx + 1])
+        except (IndexError, ValueError):
+            port = 8001
+        mcp.port = port
+        mcp.host = "0.0.0.0"
+        print(f"Starting Printify MCP server on http://0.0.0.0:{port}/mcp", flush=True)
+        mcp.run(transport="streamable-http")
+    else:
+        # Default stdio mode — for Claude Desktop and Claude Code
+        mcp.run(debug=False)
