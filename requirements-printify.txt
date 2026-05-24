@@ -1,0 +1,27 @@
+# Printify MCP Server & CLI Dependencies
+
+# Core HTTP & async
+httpx==0.27.0
+requests==2.31.0
+aiohttp==3.9.3
+
+# MCP Framework
+mcp==1.0.0
+fastmcp==0.1.5
+
+# CLI & argument parsing
+click==8.1.7
+typer==0.12.1
+
+# Data handling
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# Utilities
+tabulate==0.9.0
+colorama==0.4.6
+
+# Development (optional)
+pytest==7.4.3
+black==23.12.1
+flake8==6.1.0
