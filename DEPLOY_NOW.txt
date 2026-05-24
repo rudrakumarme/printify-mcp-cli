@@ -1,0 +1,179 @@
+================================================================================
+PRINTIFY MCP & CLI — DEPLOY TO GITHUB NOW
+================================================================================
+
+✅ YOUR CODE IS READY!
+
+You have 3 git commits with all your code. Just push to GitHub in 3 steps.
+
+================================================================================
+STEP 1: CREATE GITHUB REPOSITORY (2 minutes)
+================================================================================
+
+1. Go to: https://github.com/new
+2. Fill in:
+   - Repository name: printify-mcp (or your choice)
+   - Description: "Printify MCP Server & CLI for print-on-demand products"
+   - Visibility: Public (for open source) or Private
+3. DO NOT check "Initialize with README" (we have our own)
+4. Click "Create repository"
+5. You'll see your repository URL — COPY IT!
+
+Your URL will be one of:
+  HTTPS: https://github.com/yourusername/printify-mcp.git
+  SSH:   git@github.com:yourusername/printify-mcp.git
+
+================================================================================
+STEP 2: OPEN POWERSHELL (This directory)
+================================================================================
+
+Make sure you're in: C:\Coding\etsy\everbee
+
+Then run ONLY ONE of the commands below (your choice):
+
+================================================================================
+OPTION A: PUSH WITH HTTPS (Easiest)
+================================================================================
+
+Replace "yourusername" with your actual GitHub username!
+
+git remote add origin https://github.com/yourusername/printify-mcp.git
+git branch -M main
+git push -u origin main
+
+When prompted:
+- Username: your GitHub username
+- Password: Your personal access token (NOT your GitHub password)
+
+To get a personal access token:
+1. GitHub → Settings → Developer settings → Personal access tokens
+2. Click "Generate new token"
+3. Copy the token and paste when prompted
+
+================================================================================
+OPTION B: PUSH WITH SSH (More Secure)
+================================================================================
+
+Replace "yourusername" with your actual GitHub username!
+
+git remote add origin git@github.com:yourusername/printify-mcp.git
+git branch -M main
+git push -u origin main
+
+Note: You need SSH keys set up first. See GITHUB_DEPLOYMENT_GUIDE.md for setup.
+
+================================================================================
+STEP 3: VERIFY (30 seconds)
+================================================================================
+
+After pushing, go to: https://github.com/yourusername/printify-mcp
+
+You should see:
+✓ README_GITHUB.md (displays as the main README)
+✓ All 19 files
+✓ Clean file structure
+✓ All documentation
+
+================================================================================
+WHAT'S BEING PUSHED
+================================================================================
+
+Core Tools:
+  • mcp_server_printify.py    (550+ lines, 18 MCP tools)
+  • printify_cli.py           (600+ lines, CLI with 10+ commands)
+  • local_ai_cli.py           (350+ lines, Claude Code-like CLI)
+
+Scripts:
+  • start_printify_mcp.ps1    (Launch MCP server)
+  • printify.bat              (Windows CLI wrapper)
+
+Documentation:
+  • README_GITHUB.md          (Main README - Start here!)
+  • PRINTIFY_QUICKSTART.md    (Getting started guide)
+  • PRINTIFY_CLI_GUIDE.md     (CLI documentation)
+  • PRINTIFY_API_REFERENCE.md (API endpoints)
+  • LOCAL_AI_SETUP_GUIDE.md   (Ollama setup)
+  • LOCAL_AI_CLI_QUICKSTART.md (Local CLI guide)
+  • GITHUB_DEPLOYMENT_GUIDE.md (How to push to GitHub)
+  • GITHUB_READY.md           (Deployment checklist)
+
+Configuration:
+  • setup.py                  (Python package config)
+  • requirements-printify.txt (Dependencies)
+  • .env.example              (Configuration template)
+  • .env.printify.example     (Printify-specific config)
+  • .env.local_ai             (Local AI config)
+  • .gitignore                (Git ignore rules)
+  • LICENSE                   (MIT License)
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "fatal: remote origin already exists"
+Solution: git remote remove origin
+          Then run the add remote command again
+
+Problem: "Authentication failed"
+Solution: Check you're using a personal access token (not password)
+          Go to GitHub → Settings → Developer settings → Personal access tokens
+
+Problem: "Permission denied (publickey)" (SSH only)
+Solution: See SSH setup section in GITHUB_DEPLOYMENT_GUIDE.md
+
+Problem: Can't find my GitHub username
+Solution: Your username is visible at: github.com/[YOUR-USERNAME]
+
+================================================================================
+QUICK COMMAND COPY-PASTE
+================================================================================
+
+Just copy one of these entire blocks and paste into PowerShell:
+
+HTTPS VERSION:
+---
+git remote add origin https://github.com/yourusername/printify-mcp.git
+git branch -M main
+git push -u origin main
+---
+
+SSH VERSION:
+---
+git remote add origin git@github.com:yourusername/printify-mcp.git
+git branch -M main
+git push -u origin main
+---
+
+Replace "yourusername" with YOUR GitHub username!
+
+================================================================================
+AFTER DEPLOYMENT
+================================================================================
+
+Your code is now on GitHub! You can:
+
+1. Share the URL: https://github.com/yourusername/printify-mcp
+2. See it live on GitHub
+3. Share with others
+4. Accept contributions
+5. Create releases
+6. Set up CI/CD (optional)
+
+================================================================================
+NEED HELP?
+================================================================================
+
+See these files for detailed help:
+  • GITHUB_DEPLOYMENT_GUIDE.md - Complete step-by-step guide
+  • GITHUB_READY.md           - Deployment checklist
+  • README_GITHUB.md          - Project overview
+
+Or visit:
+  • GitHub Help: https://docs.github.com/
+  • Git Help: https://git-scm.com/doc
+
+================================================================================
+
+You're ready! Choose HTTPS or SSH above, run the commands, and you're done! 🚀
+
+================================================================================
